@@ -1,5 +1,3 @@
-# push
-
 ### useage 
 ```
 push <value>;
