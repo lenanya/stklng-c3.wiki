@@ -1,6 +1,14 @@
+# WIKI
 Welcome to the stklng-c3 wiki!
 
+## labels
+this section explains how labels work
+
+[labels](labels)
+
 ## instructions
+this section explains each of the instructions
+
 [push](push)
 
 [pop](pop)
