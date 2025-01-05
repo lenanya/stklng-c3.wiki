@@ -1,5 +1,3 @@
-# prstk
-
 ### useage 
 ```
 prstk;
